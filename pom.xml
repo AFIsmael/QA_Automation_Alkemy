@@ -14,6 +14,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <selenium.version>4.21.0</selenium.version>
         <junit.version>5.10.2</junit.version>
+        <junit.platform.version>1.11.4</junit.platform.version>
         <cucumber.version>7.18.0</cucumber.version>
         <allure.version>2.27.0</allure.version>
         <webdrivermanager.version>6.3.4</webdrivermanager.version>
@@ -36,6 +37,13 @@
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>
             <version>${junit.version}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.junit.platform</groupId>
+            <artifactId>junit-platform-suite</artifactId>
+            <version>${junit.platform.version}</version>
+            <scope>test</scope>
         </dependency>
 
         <dependency>
